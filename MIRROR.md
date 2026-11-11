@@ -74,9 +74,7 @@ Use this when backnotprop falls behind Cursor.
 
    Rewrite any new hits the same way as the existing edits. The Harness section in `skills/poteto-mode/SKILL.md` lists the mappings. `pstack/skills` paths become `<pstack skills dir>` (the multi-phase-plan playbook explains it). `check-skills.py` enforces the fork's other two rules: a `name:` equals its folder name, and a skill another skill routes to has no `disable-model-invocation: true`. The lint fixes the second itself and reports the first.
 
-4. Add a row to the top of `SYNC-LOG.md` with the date, the upstream version, and the result. Add one also when nothing changed upstream.
-
-5. Push both branches:
+4. Push both branches:
 
    ```bash
    git push origin main upstream
