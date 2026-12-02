@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 # Link this checkout's skills and subagents into the user-level folders that
 # Claude Code and Codex read, so an edit in the repo applies at once.
-# Idempotent and non-destructive: a real directory or a symlink into another
-# repo is skipped, never overwritten. `./install.sh --uninstall` removes only
-# the links that point into this checkout.
+# Idempotent and non-destructive: a real directory or a live symlink into
+# another repo is skipped, never overwritten. A dangling symlink is replaced.
+# `./install.sh --uninstall` removes only the links that point into this
+# checkout.
 set -euo pipefail
 shopt -s nullglob
 
